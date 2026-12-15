@@ -1,3 +1,5 @@
+SPDX-License-Identifier: LicenseRef-HPND-MNI
+
 Base License (in case no specifics apply)
 -----------------------------------------
 Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
@@ -9,8 +11,9 @@ patients resulting from the use or misuse of this software package.
 
 Files with the ``desc-SPM12`` entity
 ------------------------------------
-Copyright (C) 1991,1994-2020 The FIL Methods Group, Wellcome Centre for Human Neuroimaging.
+Copyright (C) 1991,1994-2020 Wellcome Centre for Human Neuroimaging.
 These resources have been originally copied and then curated to match TemplateFlow's specifications from their
-distribution within the SPM12 software, which is distributed under a GPL-2 license.
-Please refer to the GPL-2 license text for further information on how you may use these materials.
+distribution within the SPM12 software, which is distributed under the GNU General Public License,
+version 2 or (at your option) any later version (GPL-2.0-or-later).
+Their JSON sidecars declare this license; its text is in the TemplateFlow Archive, tf::docs/licenses/GPL-2.0-or-later.txt.
 

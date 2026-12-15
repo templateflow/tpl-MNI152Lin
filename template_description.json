@@ -28,14 +28,14 @@
     "Kawashima R",
     "Mazoyer B"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Ciric R",
     "Markiewicz CJ",
     "Esteban O"
   ],
   "Identifier": "MNI152Lin",
-  "License": "See LICENSE file",
+  "License": "LicenseRef-HPND-MNI",
   "Name": "Linear ICBM Average Brain (ICBM152) Stereotaxic Registration Model",
   "ReferencesAndLinks": [
     "https://doi.org/10.1006/nimg.1995.1012",
@@ -44,9 +44,9 @@
     "http://nist.mni.mcgill.ca/?p=798"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
-    "01": {
+    "1": {
       "origin": [
         -90.0,
         -126.0,
@@ -63,7 +63,7 @@
         1.0
       ]
     },
-    "02": {
+    "2": {
       "origin": [
         -90.5,
         -126.5,
@@ -78,6 +78,23 @@
         2.0,
         2.0,
         2.0
+      ]
+    },
+    "3": {
+      "zooms": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "shape": [
+        91,
+        109,
+        91
+      ],
+      "origin": [
+        -90.0,
+        -126.0,
+        -72.0
       ]
     }
   }
