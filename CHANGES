@@ -1,3 +1,14 @@
+2.0.0 2026-12-15
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 16 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: res blocks follow the file names and the image headers;
+    BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line, parts of its text updated; License of 6
+    JSON sidecars.
+  - New files: README.md.
+
 1.1.1 2026-12-15
 
   - The SPM12 T1w, T2w, PDw, epi and PET templates are written again from SPM12's own
