@@ -1,0 +1,33 @@
+1.1.1 2026-12-15
+
+  - The SPM12 T1w, T2w, PDw, epi and PET templates are written again from SPM12's own
+    files (toolbox/OldNorm/{T1,T2,PD,EPI,PET}.nii of SPM12 r7771), with their stored
+    uint8 values and SPM's scl_slope, so that they read as SPM's values
+    (scripts/restore_spm12.py). The copies added in 1.1.0 held SPM's scaled values
+    (0 to 0.87) truncated to whole numbers: every voxel was 0, but for 6 voxels of the
+    PET template at 1. The SPECT template was right and is unchanged.
+  - The res-01 and res-02 T1w, T2w and PD templates are written again from the MNI's files
+    (icbm_avg_152_{t1,t2,pd}_tal_lin.nii of the MNI's mni_icbm152_lin_nifti.zip, March
+    2018), on the same 0 to 10000 scale, 1e4 * (x - min) / (max - min) (scripts/normalize.py),
+    but without truncating it to whole numbers (scripts/sanitize.py did): they are stored as
+    int16 with scl_slope = max / 32767 and scl_inter 0 (scripts/restore_anatomicals.py) and
+    read as the scaled values within 0.16. The res-01 files had 9,588 to 9,728 distinct
+    values; now 30,001 to 30,369. The res-02 images are a cubic B-spline interpolation of the
+    MNI's 1 mm values at the 2 mm voxel centres; before, they were FreeSurfer's trilinear
+    resampling of the scaled images, truncated the same way, which mixed in zeros along the
+    outer faces of the grid. The brain and head masks are unchanged.
+  - Authors starts with Mazziotta JC and Toga AW, the first two of the 27 authors of
+    https://doi.org/10.1098/rstb.2001.0915, whose list it follows; they were missing.
+
+1.1.0 2022-03-24
+
+  - Added SPM12 templates
+
+1.0.1 2018-12-15
+
+  - Update file names to conform to BIDS derivatives standard
+  - Expand metadata to include author, citation, and resolution information
+
+1.0.0 2018-10-19
+
+  - Initial release
