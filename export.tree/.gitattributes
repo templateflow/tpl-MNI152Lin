@@ -1,0 +1,7 @@
+
+* annex.backend=MD5E
+**/.git* annex.largefiles=nothing
+*.nii annex.largefiles=anything
+*.gii annex.largefiles=anything
+*.nii.gz annex.largefiles=anything
+
